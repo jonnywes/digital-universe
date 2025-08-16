@@ -1,0 +1,24 @@
+species_id: rabbit
+stats:
+  health_max: 40
+  hunger_max: 80
+  thirst_max: 80
+  stamina_max: 120
+  reproduction_rate: 0.02
+  speed: 2
+  sense_range: 6
+  size: 0.8
+  diet: herbivore
+aggression:
+  base_mean: 0.2
+  base_std: 0.1
+lifecycle:
+  maturity_age: 120
+  old_age: 1000
+  max_age: 1400
+
+# Future state flags (used in upcoming Step 2 state system)
+capabilities:
+  can_fly: false
+  can_burrow: false
+  can_dig: true

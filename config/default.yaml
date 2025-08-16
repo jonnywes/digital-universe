@@ -1,0 +1,19 @@
+seed: 12345
+grid_size: [60, 20]
+ticks: 200
+snapshot_interval: 50
+module_paths:
+  - modules/species
+verbosity: info
+agent:
+  id: agent_01
+  start_pos: [10, 10]
+  perception_radius: 3
+calendar:
+  minutes_per_tick: 10
+  hours_per_day: 24
+  days_per_month: 30
+  months_per_year: 12
+  start_day: 1
+  start_month: 1
+  start_year: 1

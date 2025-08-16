@@ -1,0 +1,15 @@
+id: berry_bush
+type: plant
+category: flora
+grow_rate: 0.02
+max_biomass: 12.0
+preferred_moisture: [0.3, 0.8]
+seed_spread: 0.01
+initial_biomass: 2.0
+appearance: "A low, leafy bush with clusters of red berries"
+sounds: []
+possible_actions:
+  - "sways gently in the breeze"
+  - "is heavy with ripe berries"
+  - "is spreading its seeds"
+population_weight: 1.0

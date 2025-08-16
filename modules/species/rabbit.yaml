@@ -1,0 +1,121 @@
+# Species: Rabbit
+# This YAML defines the parameters for the Rabbit species in the simulation.
+# Used by the simulation engine to set behavior, needs, and stats.
+id: rabbit
+type: animal
+category: herbivore
+appearance: "A fluffy brown rabbit with long ears and a twitching nose"
+sounds:
+  - "thumps its hind leg in warning"
+  - "makes soft squeaking sounds"
+  - "grinds its teeth contentedly"
+  - "lets out a high-pitched scream when threatened"
+
+# Core stats
+health: 60.0
+stamina: 80.0
+size: 0.8
+speed: 2.5
+sense_range: 6
+
+# Behavior attributes
+diet: herbivore
+base_aggression: 0.2
+reproduction_rate: 0.02
+max_age: 600
+
+# Needs and thresholds
+initial_hunger: 15.0
+initial_thirst: 10.0
+hunger_rate: 0.12
+thirst_rate: 0.10
+hunger_threshold: 65.0
+thirst_threshold: 75.0
+stamina_regen: 1.2
+
+# Memory system
+max_memories: 12
+memory_decay_rate: 0.12
+
+# Population and spawning
+population_weight: 0.8
+initial_biomass: 1.5
+
+# Movement and pathfinding
+blocks_movement: false
+preferred_terrain: ["grass", "dirt"]
+burrow_behavior: true
+
+# Combat attributes
+attack_power: 5.0
+defense: 8.0
+flee_speed_multiplier: 2.0
+evasion_chance: 0.7
+
+# Ecological impact
+biomass_consumption: 2.0
+terrain_alteration: 0.05
+grazing_impact: 0.3
+
+# Lifecycle stages
+lifecycle:
+  young:
+    age_range: [0, 150]
+    speed_multiplier: 0.8
+    aggression_multiplier: 0.3
+  mature:
+    age_range: [150, 450]
+    speed_multiplier: 1.0
+    aggression_multiplier: 1.0
+  old:
+    age_range: [450, 600]
+    speed_multiplier: 0.7
+    aggression_multiplier: 0.6
+
+# Diet preferences
+preferred_food:
+  - berry_bush
+  - grass
+  - leaves
+  - roots
+
+# Social behavior
+social_structure: "loose_group"
+group_size_range: [2, 6]
+territory_marking: false
+cooperative_defense: true
+
+# Environmental preferences
+climate_preferences:
+  temperature_range: [10.0, 40.0]
+  humidity_range: [0.3, 0.9]
+  terrain_preferences: ["grass", "dirt"]
+
+# Burrow and shelter behavior
+burrow_system:
+  creates_burrows: true
+  burrow_depth: 2
+  burrow_entrances: 2
+  burrow_occupants: 4
+
+# Predator avoidance
+predator_avoidance:
+  detection_range: 8
+  flee_distance: 10
+  hide_in_burrows: true
+  freeze_response: 0.3
+
+# Possible actions for description system
+possible_actions:
+  - "is nibbling on fresh grass"
+  - "is twitching its nose while scanning for danger"
+  - "is digging a small burrow"
+  - "is grooming its soft fur"
+  - "is hopping between food patches"
+  - "is thumping its hind leg to warn others"
+  - "is exploring new territory"
+  - "is playing with other rabbits"
+  - "is resting in a sunny spot"
+  - "is collecting twigs for nest building"
+  - "is teaching young kits to forage"
+  - "is marking territory boundaries"

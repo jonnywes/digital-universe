@@ -1,0 +1,24 @@
+species_id: wolf
+stats:
+  health_max: 120
+  hunger_max: 100
+  thirst_max: 100
+  stamina_max: 150
+  reproduction_rate: 0.005
+  speed: 2
+  sense_range: 8
+  size: 1.2
+  diet: carnivore
+aggression:
+  base_mean: 0.6
+  base_std: 0.15
+lifecycle:
+  maturity_age: 200
+  old_age: 1600
+  max_age: 2200
+
+# Future state flags (used in upcoming Step 2 state system)
+capabilities:
+  can_fly: false
+  can_burrow: false
+  can_dig: true

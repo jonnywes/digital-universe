@@ -1,0 +1,120 @@
+id: bluecrest_bird
+type: animal
+category: bird
+appearance: "A small bird with blue feathers and a bright yellow crest"
+sounds:
+  - "chirps cheerfully"
+  - "sings a short melody"
+  - "lets out a sharp warning call"
+  - "makes soft cooing sounds"
+  - "trills in excitement"
+
+# Core stats
+health: 40.0
+stamina: 60.0
+size: 0.3
+speed: 2.0
+sense_range: 7
+
+# Behavior attributes
+diet: omnivore
+base_aggression: 0.3
+reproduction_rate: 0.015
+max_age: 400
+
+# Needs and thresholds
+initial_hunger: 10.0
+initial_thirst: 8.0
+hunger_rate: 0.10
+thirst_rate: 0.08
+hunger_threshold: 70.0
+thirst_threshold: 80.0
+stamina_regen: 1.5
+
+# Memory system
+max_memories: 8
+memory_decay_rate: 0.15
+
+# Population and spawning
+population_weight: 0.6
+initial_biomass: 0.8
+
+# Movement and pathfinding
+blocks_movement: false
+preferred_terrain: ["grass", "dirt",]
+flight_capability: true
+perch_behavior: true
+
+# Combat attributes
+attack_power: 3.0
+defense: 5.0
+flight_escape: true
+evasion_chance: 0.8
+
+# Ecological impact
+biomass_consumption: 1.0
+terrain_alteration: 0.02
+seed_dispersal: 0.4
+
+# Lifecycle stages
+lifecycle:
+  young:
+    age_range: [0, 100]
+    speed_multiplier: 0.6
+    aggression_multiplier: 0.4
+  mature:
+    age_range: [100, 300]
+    speed_multiplier: 1.0
+    aggression_multiplier: 1.0
+  old:
+    age_range: [300, 400]
+    speed_multiplier: 0.7
+    aggression_multiplier: 0.7
+
+# Diet preferences
+preferred_food:
+  - berry_bush
+  - seeds
+  - insects
+  - small_fruits
+
+# Social behavior
+social_structure: "flock"
+flock_size_range: [3, 12]
+territory_marking: true
+cooperative_foraging: true
+
+# Environmental preferences
+climate_preferences:
+  temperature_range: [15.0, 45.0]
+  humidity_range: [0.2, 0.8]
+  terrain_preferences: ["grass", "dirt"]
+
+# Flight and perching behavior
+flight_system:
+  max_flight_distance: 15
+  preferred_perch_height: 3
+  flight_stamina_cost: 2.0
+  landing_precision: 0.9
+
+# Nesting behavior
+nesting:
+  builds_nests: true
+  nest_materials: ["twigs", "leaves", "feathers"]
+  nest_location: "trees_and_bushes"
+  clutch_size: [2, 4]
+
+# Possible actions for description system
+possible_actions:
+  - "is pecking at the ground for seeds"
+  - "is carrying a twig in its beak"
+  - "is perched on a low branch, looking around"
+  - "is singing a beautiful melody"
+  - "is building a nest in the branches"
+  - "is teaching fledglings to fly"
+  - "is bathing in a puddle"
+  - "is preening its feathers"
+  - "is gathering materials for nest building"
+  - "is defending its territory from rivals"
+  - "is foraging for berries in the bushes"
+  - "is communicating with other birds in the flock"

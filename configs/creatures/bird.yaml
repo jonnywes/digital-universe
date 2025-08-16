@@ -1,0 +1,26 @@
+species_id: bird
+stats:
+  health_max: 50
+  hunger_max: 90
+  thirst_max: 90
+  stamina_max: 140
+  reproduction_rate: 0.012
+  speed: 2
+  sense_range: 7
+  size: 0.5
+  diet: omnivore
+aggression:
+  base_mean: 0.3
+  base_std: 0.1
+lifecycle:
+  maturity_age: 150
+  old_age: 1200
+  max_age: 1600
+
+# Future state flags (used in upcoming Step 2 state system)
+capabilities:
+  can_fly: true
+  can_burrow: false
+  can_dig: true
+
+

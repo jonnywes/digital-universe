@@ -1,0 +1,15 @@
+# Species: Worm
+# This YAML defines the parameters for the Worm species in the simulation.
+# Used by the simulation engine to set behavior, needs, and stats.
+id: worm
+type: animal
+category: invertebrate
+appearance: "A small earthworm, usually found near moist soil"
+
+# Population seeding parameters for initial spawn density
+population_weight: 0.8
+initial_biomass: 0.2
+
+# Notes: Behavior and stats are defined in configs/creatures/worm.yaml
+
+

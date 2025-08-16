@@ -1,0 +1,103 @@
+# Species: Wolf
+# This YAML defines the parameters for the Wolf species in the simulation.
+# Used by the simulation engine to set behavior, needs, and stats.
+id: wolf
+type: animal
+category: carnivore
+appearance: "A lean grey wolf with piercing yellow eyes"
+sounds:
+  - "howls at the moon"
+  - "growls softly"
+  - "barks sharply"
+  - "whimpers quietly"
+
+# Core stats
+health: 120.0
+stamina: 150.0
+size: 2.5
+speed: 3.0
+sense_range: 8
+
+# Behavior attributes
+diet: carnivore
+base_aggression: 0.7
+reproduction_rate: 0.005
+max_age: 800
+
+# Needs and thresholds
+initial_hunger: 20.0
+initial_thirst: 15.0
+hunger_rate: 0.15
+thirst_rate: 0.12
+hunger_threshold: 60.0
+thirst_threshold: 70.0
+stamina_regen: 0.8
+
+# Memory system
+max_memories: 15
+memory_decay_rate: 0.08
+
+# Population and spawning
+population_weight: 0.2
+initial_biomass: 3.0
+
+# Movement and pathfinding
+blocks_movement: false
+preferred_terrain: ["grass", "dirt"]
+
+# Combat attributes
+attack_power: 25.0
+defense: 15.0
+pack_behavior: true
+hunting_cooperation: 0.6
+
+# Ecological impact
+biomass_consumption: 5.0
+terrain_alteration: 0.1
+
+# Lifecycle stages
+lifecycle:
+  young:
+    age_range: [0, 200]
+    speed_multiplier: 0.7
+    aggression_multiplier: 0.5
+  mature:
+    age_range: [200, 600]
+    speed_multiplier: 1.0
+    aggression_multiplier: 1.0
+  old:
+    age_range: [600, 800]
+    speed_multiplier: 0.6
+    aggression_multiplier: 0.8
+
+# Diet preferences
+preferred_prey:
+  - rabbit
+  - bluebird
+  - deer
+  - small_herbivores
+
+# Social behavior
+social_structure: "pack"
+pack_size_range: [3, 8]
+dominance_hierarchy: true
+cooperative_hunting: true
+
+# Environmental preferences
+climate_preferences:
+  temperature_range: [5.0, 35.0]
+  humidity_range: [0.2, 0.8]
+  terrain_preferences: ["grass", "dirt"]
+
+# Possible actions for description system
+possible_actions:
+  - "is stalking prey through the underbrush"
+  - "is sniffing the ground for tracks"
+  - "is resting under a tree"
+  - "is patrolling its territory"
+  - "is communicating with pack members"
+  - "is marking territory boundaries"
+  - "is leading the pack on a hunt"
+  - "is caring for young pups"
+  - "is challenging a rival for dominance"
+  - "is cooperating with pack to bring down large prey"

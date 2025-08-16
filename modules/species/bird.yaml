@@ -1,0 +1,15 @@
+# Species: Bird
+# This YAML defines the parameters for the Bird species in the simulation.
+# Used by the simulation engine to set behavior, needs, and stats.
+id: bird
+type: animal
+category: bird
+appearance: "A small generic bird"
+
+# Population seeding parameters for initial spawn density
+population_weight: 0.5
+initial_biomass: 0.3
+
+# Notes: Actual behavior and stats are driven by configs/creatures/bird.yaml
+
+

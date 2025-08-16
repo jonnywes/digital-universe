@@ -1,0 +1,26 @@
+species_id: worm
+stats:
+  health_max: 20
+  hunger_max: 60
+  thirst_max: 60
+  stamina_max: 80
+  reproduction_rate: 0.03
+  speed: 1
+  sense_range: 3
+  size: 0.2
+  diet: herbivore
+aggression:
+  base_mean: 0.05
+  base_std: 0.02
+lifecycle:
+  maturity_age: 50
+  old_age: 600
+  max_age: 800
+
+# Future state flags (used in upcoming Step 2 state system)
+capabilities:
+  can_fly: false
+  can_burrow: true
+  can_dig: false
+
+

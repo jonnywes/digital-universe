@@ -1,0 +1,2375 @@
+[2025-08-09 18:56:05] INFO: Module path configured: modules/species
+[2025-08-09 18:56:05] INFO: Simulation initialized with seed 12345
+[2025-08-09 18:56:05] INFO: World size: 20x20
+[2025-08-09 18:56:05] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:06:43] INFO: Module path configured: modules/species
+[2025-08-09 19:06:43] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:06:43] INFO: World size: 20x20
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:06:43] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:06:50] INFO: Module path configured: modules/species
+[2025-08-09 19:06:50] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:06:50] INFO: World size: 20x20
+[2025-08-09 19:06:50] INFO: Starting simulation for 50 ticks
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:06:50] INFO: Progress: 20.0% (tick 10/50, avg: 0.024s)
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 19:06:50] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 19:06:51] INFO: Progress: 40.0% (tick 20/50, avg: 0.029s)
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 19:06:51] INFO: Progress: 60.0% (tick 30/50, avg: 0.011s)
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 38 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 39 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 40 entries
+[2025-08-09 19:06:51] INFO: Progress: 80.0% (tick 40/50, avg: 0.020s)
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 41 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 42 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 43 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 44 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 45 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 46 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 47 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 48 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 49 entries
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 50 entries
+[2025-08-09 19:06:51] INFO: Progress: 100.0% (tick 50/50, avg: 0.035s)
+[2025-08-09 19:06:51] INFO: Snapshot written for tick 50
+[2025-08-09 19:06:51] INFO: Simulation completed in 1.23 seconds
+[2025-08-09 19:06:51] INFO: Average tick time: 0.024 seconds
+[2025-08-09 19:06:51] INFO: Journal written for agent_01: 50 entries
+[2025-08-09 19:06:51] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 1, 'total_events': 61}
+[2025-08-09 19:08:02] INFO: Module path configured: modules/species
+[2025-08-09 19:08:02] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:08:02] INFO: World size: 20x20
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:08:02] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:08:08] INFO: Module path configured: modules/species
+[2025-08-09 19:08:08] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:08:08] INFO: World size: 20x20
+[2025-08-09 19:08:08] INFO: Starting simulation for 100 ticks
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:08:08] INFO: Progress: 10.0% (tick 10/100, avg: 0.014s)
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 19:08:08] INFO: Progress: 20.0% (tick 20/100, avg: 0.016s)
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 19:08:08] INFO: Progress: 30.0% (tick 30/100, avg: 0.018s)
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 38 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 39 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 40 entries
+[2025-08-09 19:08:08] INFO: Progress: 40.0% (tick 40/100, avg: 0.017s)
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 41 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 42 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 43 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 44 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 45 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 46 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 47 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 48 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 49 entries
+[2025-08-09 19:08:08] INFO: Journal written for agent_01: 50 entries
+[2025-08-09 19:08:08] INFO: Progress: 50.0% (tick 50/100, avg: 0.017s)
+[2025-08-09 19:08:08] INFO: Snapshot written for tick 50
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 51 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 52 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 53 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 54 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 55 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 56 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 57 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 58 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 59 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 60 entries
+[2025-08-09 19:08:09] INFO: Progress: 60.0% (tick 60/100, avg: 0.022s)
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 61 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 62 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 63 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 64 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 65 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 66 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 67 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 68 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 69 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 70 entries
+[2025-08-09 19:08:09] INFO: Progress: 70.0% (tick 70/100, avg: 0.019s)
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 71 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 72 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 73 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 74 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 75 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 76 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 77 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 78 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 79 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 80 entries
+[2025-08-09 19:08:09] INFO: Progress: 80.0% (tick 80/100, avg: 0.018s)
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 81 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 82 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 83 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 84 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 85 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 86 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 87 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 88 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 89 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 90 entries
+[2025-08-09 19:08:09] INFO: Progress: 90.0% (tick 90/100, avg: 0.012s)
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 91 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 92 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 93 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 94 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 95 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 96 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 97 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 98 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 99 entries
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:08:09] INFO: Progress: 100.0% (tick 100/100, avg: 0.023s)
+[2025-08-09 19:08:09] INFO: Snapshot written for tick 100
+[2025-08-09 19:08:09] INFO: Simulation completed in 1.86 seconds
+[2025-08-09 19:08:09] INFO: Average tick time: 0.018 seconds
+[2025-08-09 19:08:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:08:09] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 2, 'total_events': 171}
+[2025-08-09 19:08:55] INFO: Module path configured: modules/species
+[2025-08-09 19:08:55] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:08:55] INFO: World size: 20x20
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:08:55] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:39:40] INFO: Module path configured: modules/species
+[2025-08-09 19:39:40] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:39:40] INFO: World size: 20x20
+[2025-08-09 19:39:40] INFO: Starting simulation for 200 ticks
+[2025-08-09 19:39:40] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:39:40] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:39:40] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:39:40] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:39:41] INFO: Progress: 5.0% (tick 10/200, avg: 0.059s)
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 19:39:41] INFO: Progress: 10.0% (tick 20/200, avg: 0.016s)
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 19:39:41] INFO: Progress: 15.0% (tick 30/200, avg: 0.016s)
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 38 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 39 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 40 entries
+[2025-08-09 19:39:41] INFO: Progress: 20.0% (tick 40/200, avg: 0.023s)
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 41 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 42 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 43 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 44 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 45 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 46 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 47 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 48 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 49 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 50 entries
+[2025-08-09 19:39:41] INFO: Progress: 25.0% (tick 50/200, avg: 0.019s)
+[2025-08-09 19:39:41] INFO: Snapshot written for tick 50
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 51 entries
+[2025-08-09 19:39:41] INFO: Journal written for agent_01: 52 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 53 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 54 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 55 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 56 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 57 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 58 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 59 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 60 entries
+[2025-08-09 19:39:42] INFO: Progress: 30.0% (tick 60/200, avg: 0.013s)
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 61 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 62 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 63 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 64 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 65 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 66 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 67 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 68 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 69 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 70 entries
+[2025-08-09 19:39:42] INFO: Progress: 35.0% (tick 70/200, avg: 0.022s)
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 71 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 72 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 73 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 74 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 75 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 76 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 77 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 78 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 79 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 80 entries
+[2025-08-09 19:39:42] INFO: Progress: 40.0% (tick 80/200, avg: 0.025s)
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 81 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 82 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 83 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 84 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 85 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 86 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 87 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 88 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 89 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 90 entries
+[2025-08-09 19:39:42] INFO: Progress: 45.0% (tick 90/200, avg: 0.023s)
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 91 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 92 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 93 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 94 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 95 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 96 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 97 entries
+[2025-08-09 19:39:42] INFO: Journal written for agent_01: 98 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 99 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Progress: 50.0% (tick 100/200, avg: 0.022s)
+[2025-08-09 19:39:43] INFO: Snapshot written for tick 100
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Progress: 55.0% (tick 110/200, avg: 0.019s)
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Progress: 60.0% (tick 120/200, avg: 0.018s)
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Progress: 65.0% (tick 130/200, avg: 0.010s)
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Progress: 70.0% (tick 140/200, avg: 0.023s)
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:43] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Progress: 75.0% (tick 150/200, avg: 0.016s)
+[2025-08-09 19:39:44] INFO: Snapshot written for tick 150
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Progress: 80.0% (tick 160/200, avg: 0.017s)
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Progress: 85.0% (tick 170/200, avg: 0.019s)
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Progress: 90.0% (tick 180/200, avg: 0.019s)
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Progress: 95.0% (tick 190/200, avg: 0.019s)
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:44] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Progress: 100.0% (tick 200/200, avg: 0.025s)
+[2025-08-09 19:39:45] INFO: Snapshot written for tick 200
+[2025-08-09 19:39:45] INFO: Simulation completed in 4.58 seconds
+[2025-08-09 19:39:45] INFO: Average tick time: 0.021 seconds
+[2025-08-09 19:39:45] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:39:45] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 381}
+[2025-08-09 19:46:49] INFO: Module path configured: modules/species
+[2025-08-09 19:46:49] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:46:49] INFO: World size: 20x20
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:46:49] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:53:05] INFO: Module path configured: modules/species
+[2025-08-09 19:53:05] INFO: Simulation initialized with seed 12345
+[2025-08-09 19:53:05] INFO: World size: 20x20
+[2025-08-09 19:53:05] INFO: Starting simulation for 200 ticks
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 19:53:05] INFO: Progress: 5.0% (tick 10/200, avg: 0.018s)
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 19:53:05] INFO: Progress: 10.0% (tick 20/200, avg: 0.014s)
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 19:53:05] INFO: Progress: 15.0% (tick 30/200, avg: 0.015s)
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 38 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 39 entries
+[2025-08-09 19:53:05] INFO: Journal written for agent_01: 40 entries
+[2025-08-09 19:53:05] INFO: Progress: 20.0% (tick 40/200, avg: 0.021s)
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 41 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 42 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 43 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 44 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 45 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 46 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 47 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 48 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 49 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 50 entries
+[2025-08-09 19:53:06] INFO: Progress: 25.0% (tick 50/200, avg: 0.026s)
+[2025-08-09 19:53:06] INFO: Snapshot written for tick 50
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 51 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 52 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 53 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 54 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 55 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 56 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 57 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 58 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 59 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 60 entries
+[2025-08-09 19:53:06] INFO: Progress: 30.0% (tick 60/200, avg: 0.019s)
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 61 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 62 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 63 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 64 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 65 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 66 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 67 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 68 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 69 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 70 entries
+[2025-08-09 19:53:06] INFO: Progress: 35.0% (tick 70/200, avg: 0.018s)
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 71 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 72 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 73 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 74 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 75 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 76 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 77 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 78 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 79 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 80 entries
+[2025-08-09 19:53:06] INFO: Progress: 40.0% (tick 80/200, avg: 0.019s)
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 81 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 82 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 83 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 84 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 85 entries
+[2025-08-09 19:53:06] INFO: Journal written for agent_01: 86 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 87 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 88 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 89 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 90 entries
+[2025-08-09 19:53:07] INFO: Progress: 45.0% (tick 90/200, avg: 0.021s)
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 91 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 92 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 93 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 94 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 95 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 96 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 97 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 98 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 99 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Progress: 50.0% (tick 100/200, avg: 0.016s)
+[2025-08-09 19:53:07] INFO: Snapshot written for tick 100
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Progress: 55.0% (tick 110/200, avg: 0.018s)
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Progress: 60.0% (tick 120/200, avg: 0.021s)
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:07] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Progress: 65.0% (tick 130/200, avg: 0.034s)
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Progress: 70.0% (tick 140/200, avg: 0.022s)
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Progress: 75.0% (tick 150/200, avg: 0.025s)
+[2025-08-09 19:53:08] INFO: Snapshot written for tick 150
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Progress: 80.0% (tick 160/200, avg: 0.021s)
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:08] INFO: Progress: 85.0% (tick 170/200, avg: 0.024s)
+[2025-08-09 19:53:08] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Progress: 90.0% (tick 180/200, avg: 0.027s)
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Progress: 95.0% (tick 190/200, avg: 0.022s)
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Progress: 100.0% (tick 200/200, avg: 0.026s)
+[2025-08-09 19:53:09] INFO: Snapshot written for tick 200
+[2025-08-09 19:53:09] INFO: Simulation completed in 4.46 seconds
+[2025-08-09 19:53:09] INFO: Average tick time: 0.021 seconds
+[2025-08-09 19:53:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 19:53:09] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 591}
+[2025-08-09 20:02:07] INFO: Module path configured: modules/species
+[2025-08-09 20:02:07] INFO: Simulation initialized with seed 12345
+[2025-08-09 20:02:07] INFO: World size: 20x20
+[2025-08-09 20:02:07] INFO: Starting simulation for 200 ticks
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 20:02:07] INFO: Progress: 5.0% (tick 10/200, avg: 0.017s)
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 20:02:07] INFO: Progress: 10.0% (tick 20/200, avg: 0.018s)
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 20:02:07] INFO: Progress: 15.0% (tick 30/200, avg: 0.025s)
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 38 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 39 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 40 entries
+[2025-08-09 20:02:07] INFO: Progress: 20.0% (tick 40/200, avg: 0.016s)
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 41 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 42 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 43 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 44 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 45 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 46 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 47 entries
+[2025-08-09 20:02:07] INFO: Journal written for agent_01: 48 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 49 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 50 entries
+[2025-08-09 20:02:08] INFO: Progress: 25.0% (tick 50/200, avg: 0.019s)
+[2025-08-09 20:02:08] INFO: Snapshot written for tick 50
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 51 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 52 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 53 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 54 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 55 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 56 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 57 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 58 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 59 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 60 entries
+[2025-08-09 20:02:08] INFO: Progress: 30.0% (tick 60/200, avg: 0.018s)
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 61 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 62 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 63 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 64 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 65 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 66 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 67 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 68 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 69 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 70 entries
+[2025-08-09 20:02:08] INFO: Progress: 35.0% (tick 70/200, avg: 0.018s)
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 71 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 72 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 73 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 74 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 75 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 76 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 77 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 78 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 79 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 80 entries
+[2025-08-09 20:02:08] INFO: Progress: 40.0% (tick 80/200, avg: 0.034s)
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 81 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 82 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 83 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 84 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 85 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 86 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 87 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 88 entries
+[2025-08-09 20:02:08] INFO: Journal written for agent_01: 89 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 90 entries
+[2025-08-09 20:02:09] INFO: Progress: 45.0% (tick 90/200, avg: 0.024s)
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 91 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 92 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 93 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 94 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 95 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 96 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 97 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 98 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 99 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Progress: 50.0% (tick 100/200, avg: 0.020s)
+[2025-08-09 20:02:09] INFO: Snapshot written for tick 100
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Progress: 55.0% (tick 110/200, avg: 0.025s)
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Progress: 60.0% (tick 120/200, avg: 0.019s)
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Progress: 65.0% (tick 130/200, avg: 0.024s)
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:09] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Progress: 70.0% (tick 140/200, avg: 0.022s)
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Progress: 75.0% (tick 150/200, avg: 0.018s)
+[2025-08-09 20:02:10] INFO: Snapshot written for tick 150
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Progress: 80.0% (tick 160/200, avg: 0.021s)
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Progress: 85.0% (tick 170/200, avg: 0.020s)
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:10] INFO: Progress: 90.0% (tick 180/200, avg: 0.019s)
+[2025-08-09 20:02:10] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Progress: 95.0% (tick 190/200, avg: 0.025s)
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Progress: 100.0% (tick 200/200, avg: 0.020s)
+[2025-08-09 20:02:11] INFO: Snapshot written for tick 200
+[2025-08-09 20:02:11] INFO: Simulation completed in 4.34 seconds
+[2025-08-09 20:02:11] INFO: Average tick time: 0.021 seconds
+[2025-08-09 20:02:11] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:02:11] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 791}
+[2025-08-09 20:09:05] INFO: Module path configured: modules/species
+[2025-08-09 20:09:05] INFO: Simulation initialized with seed 12345
+[2025-08-09 20:09:05] INFO: World size: 20x20
+[2025-08-09 20:09:05] INFO: Starting simulation for 200 ticks
+[2025-08-09 20:09:05] ERROR: Simulation error: 'SimulationOrchestrator' object has no attribute 'dehydration'
+[2025-08-09 20:09:05] INFO: Simulation completed in 0.01 seconds
+[2025-08-09 20:09:05] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 20:09:05] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 791}
+[2025-08-09 20:14:17] INFO: Module path configured: modules/species
+[2025-08-09 20:14:17] INFO: Simulation initialized with seed 12345
+[2025-08-09 20:14:17] INFO: World size: 20x20
+[2025-08-09 20:14:17] INFO: Starting simulation for 200 ticks
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 0
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 1
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 2
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 3
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 4
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 5
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 6
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 7
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 8
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 9
+[2025-08-09 20:14:17] INFO: Progress: 5.0% (tick 10/200, avg: 0.004s)
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 10
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 11
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 12
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 13
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 14
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 15
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 16
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 17
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 18
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 19
+[2025-08-09 20:14:17] INFO: Progress: 10.0% (tick 20/200, avg: 0.003s)
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 20
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 21
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 22
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 23
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 24
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 25
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 26
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 27
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 28
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 29
+[2025-08-09 20:14:17] INFO: Progress: 15.0% (tick 30/200, avg: 0.003s)
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 30
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 31
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 32
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 33
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 34
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 35
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 36
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 37
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 38
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 39
+[2025-08-09 20:14:17] INFO: Progress: 20.0% (tick 40/200, avg: 0.003s)
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 40
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 41
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 42
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 43
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 44
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 45
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 46
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 47
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 48
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 49
+[2025-08-09 20:14:17] INFO: Progress: 25.0% (tick 50/200, avg: 0.004s)
+[2025-08-09 20:14:17] INFO: Snapshot written for tick 50
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 50
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 51
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 52
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 53
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 54
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 55
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 56
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 57
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 58
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 59
+[2025-08-09 20:14:17] INFO: Progress: 30.0% (tick 60/200, avg: 0.006s)
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 60
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 61
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 62
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 63
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 64
+[2025-08-09 20:14:17] ERROR: Agent agent_01 has died of dehydration at tick 65
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 66
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 67
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 68
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 69
+[2025-08-09 20:14:18] INFO: Progress: 35.0% (tick 70/200, avg: 0.005s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 70
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 71
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 72
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 73
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 74
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 75
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 76
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 77
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 78
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 79
+[2025-08-09 20:14:18] INFO: Progress: 40.0% (tick 80/200, avg: 0.004s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 80
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 81
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 82
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 83
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 84
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 85
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 86
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 87
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 88
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 89
+[2025-08-09 20:14:18] INFO: Progress: 45.0% (tick 90/200, avg: 0.004s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 90
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 91
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 92
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 93
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 94
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 95
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 96
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 97
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 98
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 99
+[2025-08-09 20:14:18] INFO: Progress: 50.0% (tick 100/200, avg: 0.004s)
+[2025-08-09 20:14:18] INFO: Snapshot written for tick 100
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 100
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 101
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 102
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 103
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 104
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 105
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 106
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 107
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 108
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 109
+[2025-08-09 20:14:18] INFO: Progress: 55.0% (tick 110/200, avg: 0.003s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 110
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 111
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 112
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 113
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 114
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 115
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 116
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 117
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 118
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 119
+[2025-08-09 20:14:18] INFO: Progress: 60.0% (tick 120/200, avg: 0.003s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 120
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 121
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 122
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 123
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 124
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 125
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 126
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 127
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 128
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 129
+[2025-08-09 20:14:18] INFO: Progress: 65.0% (tick 130/200, avg: 0.003s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 130
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 131
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 132
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 133
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 134
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 135
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 136
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 137
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 138
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 139
+[2025-08-09 20:14:18] INFO: Progress: 70.0% (tick 140/200, avg: 0.003s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 140
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 141
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 142
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 143
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 144
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 145
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 146
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 147
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 148
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 149
+[2025-08-09 20:14:18] INFO: Progress: 75.0% (tick 150/200, avg: 0.002s)
+[2025-08-09 20:14:18] INFO: Snapshot written for tick 150
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 150
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 151
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 152
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 153
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 154
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 155
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 156
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 157
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 158
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 159
+[2025-08-09 20:14:18] INFO: Progress: 80.0% (tick 160/200, avg: 0.004s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 160
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 161
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 162
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 163
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 164
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 165
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 166
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 167
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 168
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 169
+[2025-08-09 20:14:18] INFO: Progress: 85.0% (tick 170/200, avg: 0.003s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 170
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 171
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 172
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 173
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 174
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 175
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 176
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 177
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 178
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 179
+[2025-08-09 20:14:18] INFO: Progress: 90.0% (tick 180/200, avg: 0.002s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 180
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 181
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 182
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 183
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 184
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 185
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 186
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 187
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 188
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 189
+[2025-08-09 20:14:18] INFO: Progress: 95.0% (tick 190/200, avg: 0.004s)
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 190
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 191
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 192
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 193
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 194
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 195
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 196
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 197
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 198
+[2025-08-09 20:14:18] ERROR: Agent agent_01 has died of dehydration at tick 199
+[2025-08-09 20:14:18] INFO: Progress: 100.0% (tick 200/200, avg: 0.003s)
+[2025-08-09 20:14:18] INFO: Snapshot written for tick 200
+[2025-08-09 20:14:18] INFO: Simulation completed in 0.73 seconds
+[2025-08-09 20:14:18] INFO: Average tick time: 0.003 seconds
+[2025-08-09 20:14:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:14:18] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 791}
+[2025-08-09 20:17:46] INFO: Module path configured: modules/species
+[2025-08-09 20:17:46] INFO: Simulation initialized with seed 12345
+[2025-08-09 20:17:46] INFO: World size: 20x20
+[2025-08-09 20:17:46] INFO: Starting simulation for 200 ticks
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 20:17:46] INFO: Progress: 5.0% (tick 10/200, avg: 0.019s)
+[2025-08-09 20:17:46] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 20:17:47] INFO: Progress: 10.0% (tick 20/200, avg: 0.023s)
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 26
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 27
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 28
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 29
+[2025-08-09 20:17:47] INFO: Progress: 15.0% (tick 30/200, avg: 0.013s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 30
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 31
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 32
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 33
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 34
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 35
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 36
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 37
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 38
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 39
+[2025-08-09 20:17:47] INFO: Progress: 20.0% (tick 40/200, avg: 0.003s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 40
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 41
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 42
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 43
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 44
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 45
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 46
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 47
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 48
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 49
+[2025-08-09 20:17:47] INFO: Progress: 25.0% (tick 50/200, avg: 0.003s)
+[2025-08-09 20:17:47] INFO: Snapshot written for tick 50
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 50
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 51
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 52
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 53
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 54
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 55
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 56
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 57
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 58
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 59
+[2025-08-09 20:17:47] INFO: Progress: 30.0% (tick 60/200, avg: 0.004s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 60
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 61
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 62
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 63
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 64
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 65
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 66
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 67
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 68
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 69
+[2025-08-09 20:17:47] INFO: Progress: 35.0% (tick 70/200, avg: 0.004s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 70
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 71
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 72
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 73
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 74
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 75
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 76
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 77
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 78
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 79
+[2025-08-09 20:17:47] INFO: Progress: 40.0% (tick 80/200, avg: 0.004s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 80
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 81
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 82
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 83
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 84
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 85
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 86
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 87
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 88
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 89
+[2025-08-09 20:17:47] INFO: Progress: 45.0% (tick 90/200, avg: 0.005s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 90
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 91
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 92
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 93
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 94
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 95
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 96
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 97
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 98
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 99
+[2025-08-09 20:17:47] INFO: Progress: 50.0% (tick 100/200, avg: 0.004s)
+[2025-08-09 20:17:47] INFO: Snapshot written for tick 100
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 100
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 101
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 102
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 103
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 104
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 105
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 106
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 107
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 108
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 109
+[2025-08-09 20:17:47] INFO: Progress: 55.0% (tick 110/200, avg: 0.004s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 110
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 111
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 112
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 113
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 114
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 115
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 116
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 117
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 118
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 119
+[2025-08-09 20:17:47] INFO: Progress: 60.0% (tick 120/200, avg: 0.003s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 120
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 121
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 122
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 123
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 124
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 125
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 126
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 127
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 128
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 129
+[2025-08-09 20:17:47] INFO: Progress: 65.0% (tick 130/200, avg: 0.003s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 130
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 131
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 132
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 133
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 134
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 135
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 136
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 137
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 138
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 139
+[2025-08-09 20:17:47] INFO: Progress: 70.0% (tick 140/200, avg: 0.003s)
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 140
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 141
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 142
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 143
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 144
+[2025-08-09 20:17:47] ERROR: Agent agent_01 has died of dehydration at tick 145
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:47] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Progress: 75.0% (tick 150/200, avg: 0.021s)
+[2025-08-09 20:17:48] INFO: Snapshot written for tick 150
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Progress: 80.0% (tick 160/200, avg: 0.025s)
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Progress: 85.0% (tick 170/200, avg: 0.020s)
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 172
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 173
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 174
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 175
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 176
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 177
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 178
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 179
+[2025-08-09 20:17:48] INFO: Progress: 90.0% (tick 180/200, avg: 0.009s)
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 180
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 181
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 182
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 183
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 184
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 185
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 186
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 187
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 188
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 189
+[2025-08-09 20:17:48] INFO: Progress: 95.0% (tick 190/200, avg: 0.004s)
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 190
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 191
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 192
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 193
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 194
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 195
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 196
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 197
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 198
+[2025-08-09 20:17:48] ERROR: Agent agent_01 has died of dehydration at tick 199
+[2025-08-09 20:17:48] INFO: Progress: 100.0% (tick 200/200, avg: 0.004s)
+[2025-08-09 20:17:48] INFO: Snapshot written for tick 200
+[2025-08-09 20:17:48] INFO: Simulation completed in 1.90 seconds
+[2025-08-09 20:17:48] INFO: Average tick time: 0.009 seconds
+[2025-08-09 20:17:48] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:17:48] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 843}
+[2025-08-09 20:19:29] INFO: Module path configured: modules/species
+[2025-08-09 20:19:29] INFO: Simulation initialized with seed 12345
+[2025-08-09 20:19:29] INFO: World size: 20x20
+[2025-08-09 20:19:29] INFO: Starting simulation for 200 ticks
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 20:19:29] INFO: Progress: 5.0% (tick 10/200, avg: 0.019s)
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 20:19:29] INFO: Progress: 10.0% (tick 20/200, avg: 0.024s)
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 20:19:29] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 26
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 27
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 28
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 29
+[2025-08-09 20:19:29] INFO: Progress: 15.0% (tick 30/200, avg: 0.015s)
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 30
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 31
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 32
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 33
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 34
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 35
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 36
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 37
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 38
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 39
+[2025-08-09 20:19:29] INFO: Progress: 20.0% (tick 40/200, avg: 0.005s)
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 40
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 41
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 42
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 43
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 44
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 45
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 46
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 47
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 48
+[2025-08-09 20:19:29] ERROR: Agent agent_01 has died of dehydration at tick 49
+[2025-08-09 20:19:29] INFO: Progress: 25.0% (tick 50/200, avg: 0.004s)
+[2025-08-09 20:19:29] INFO: Snapshot written for tick 50
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 50
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 51
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 52
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 53
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 54
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 55
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 56
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 57
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 58
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 59
+[2025-08-09 20:19:30] INFO: Progress: 30.0% (tick 60/200, avg: 0.004s)
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 60
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 61
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 62
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 63
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 64
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 65
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 66
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 67
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 68
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 69
+[2025-08-09 20:19:30] INFO: Progress: 35.0% (tick 70/200, avg: 0.004s)
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 70
+[2025-08-09 20:19:30] ERROR: Agent agent_01 has died of dehydration at tick 71
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 73 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 74 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 75 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 76 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 77 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 78 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 79 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 80 entries
+[2025-08-09 20:19:30] INFO: Progress: 40.0% (tick 80/200, avg: 0.022s)
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 81 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 82 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 83 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 84 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 85 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 86 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 87 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 88 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 89 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 90 entries
+[2025-08-09 20:19:30] INFO: Progress: 45.0% (tick 90/200, avg: 0.021s)
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 91 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 92 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 93 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 94 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 95 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 96 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 97 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 98 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 99 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Progress: 50.0% (tick 100/200, avg: 0.025s)
+[2025-08-09 20:19:30] INFO: Snapshot written for tick 100
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:30] INFO: Progress: 55.0% (tick 110/200, avg: 0.020s)
+[2025-08-09 20:19:30] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Progress: 60.0% (tick 120/200, avg: 0.023s)
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Progress: 65.0% (tick 130/200, avg: 0.020s)
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 136
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 137
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 138
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 139
+[2025-08-09 20:19:31] INFO: Progress: 70.0% (tick 140/200, avg: 0.028s)
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 140
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 141
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 142
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 143
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 144
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 145
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 146
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 147
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 148
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 149
+[2025-08-09 20:19:31] INFO: Progress: 75.0% (tick 150/200, avg: 0.005s)
+[2025-08-09 20:19:31] INFO: Snapshot written for tick 150
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 150
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 151
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 152
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 153
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 154
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 155
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 156
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 157
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 158
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 159
+[2025-08-09 20:19:31] INFO: Progress: 80.0% (tick 160/200, avg: 0.003s)
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 160
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 161
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 162
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 163
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 164
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 165
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 166
+[2025-08-09 20:19:31] ERROR: Agent agent_01 has died of dehydration at tick 167
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Progress: 85.0% (tick 170/200, avg: 0.006s)
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:31] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Progress: 90.0% (tick 180/200, avg: 0.020s)
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Progress: 95.0% (tick 190/200, avg: 0.029s)
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Progress: 100.0% (tick 200/200, avg: 0.021s)
+[2025-08-09 20:19:32] INFO: Snapshot written for tick 200
+[2025-08-09 20:19:32] INFO: Simulation completed in 3.26 seconds
+[2025-08-09 20:19:32] INFO: Average tick time: 0.016 seconds
+[2025-08-09 20:19:32] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:19:32] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 965}
+[2025-08-09 20:20:50] INFO: Module path configured: modules/species
+[2025-08-09 20:20:50] INFO: Simulation initialized with seed 12345
+[2025-08-09 20:20:50] INFO: World size: 20x20
+[2025-08-09 20:20:50] INFO: Starting simulation for 200 ticks
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 20:20:50] INFO: Progress: 5.0% (tick 10/200, avg: 0.020s)
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 20:20:50] INFO: Progress: 10.0% (tick 20/200, avg: 0.025s)
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 20:20:50] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 20:20:50] INFO: Progress: 15.0% (tick 30/200, avg: 0.026s)
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 38 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 39 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 40 entries
+[2025-08-09 20:20:51] INFO: Progress: 20.0% (tick 40/200, avg: 0.024s)
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 41 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 42 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 43 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 44 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 45 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 46 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 47 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 48 entries
+[2025-08-09 20:20:51] INFO: Journal written for agent_01: 49 entries
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 49
+[2025-08-09 20:20:51] INFO: Progress: 25.0% (tick 50/200, avg: 0.023s)
+[2025-08-09 20:20:51] INFO: Snapshot written for tick 50
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 50
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 51
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 52
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 53
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 54
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 55
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 56
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 57
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 58
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 59
+[2025-08-09 20:20:51] INFO: Progress: 30.0% (tick 60/200, avg: 0.003s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 60
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 61
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 62
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 63
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 64
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 65
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 66
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 67
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 68
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 69
+[2025-08-09 20:20:51] INFO: Progress: 35.0% (tick 70/200, avg: 0.003s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 70
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 71
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 72
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 73
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 74
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 75
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 76
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 77
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 78
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 79
+[2025-08-09 20:20:51] INFO: Progress: 40.0% (tick 80/200, avg: 0.003s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 80
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 81
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 82
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 83
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 84
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 85
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 86
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 87
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 88
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 89
+[2025-08-09 20:20:51] INFO: Progress: 45.0% (tick 90/200, avg: 0.003s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 90
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 91
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 92
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 93
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 94
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 95
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 96
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 97
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 98
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 99
+[2025-08-09 20:20:51] INFO: Progress: 50.0% (tick 100/200, avg: 0.002s)
+[2025-08-09 20:20:51] INFO: Snapshot written for tick 100
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 100
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 101
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 102
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 103
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 104
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 105
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 106
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 107
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 108
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 109
+[2025-08-09 20:20:51] INFO: Progress: 55.0% (tick 110/200, avg: 0.004s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 110
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 111
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 112
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 113
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 114
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 115
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 116
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 117
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 118
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 119
+[2025-08-09 20:20:51] INFO: Progress: 60.0% (tick 120/200, avg: 0.004s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 120
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 121
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 122
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 123
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 124
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 125
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 126
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 127
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 128
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 129
+[2025-08-09 20:20:51] INFO: Progress: 65.0% (tick 130/200, avg: 0.004s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 130
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 131
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 132
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 133
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 134
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 135
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 136
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 137
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 138
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 139
+[2025-08-09 20:20:51] INFO: Progress: 70.0% (tick 140/200, avg: 0.004s)
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 140
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 141
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 142
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 143
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 144
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 145
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 146
+[2025-08-09 20:20:51] ERROR: Agent agent_01 has died of dehydration at tick 147
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 148
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 149
+[2025-08-09 20:20:52] INFO: Progress: 75.0% (tick 150/200, avg: 0.020s)
+[2025-08-09 20:20:52] INFO: Snapshot written for tick 150
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 150
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 151
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 152
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 153
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 154
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 155
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 156
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 157
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 158
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 159
+[2025-08-09 20:20:52] INFO: Progress: 80.0% (tick 160/200, avg: 0.003s)
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 160
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 161
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 162
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 163
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 164
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 165
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 166
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 167
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 168
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 169
+[2025-08-09 20:20:52] INFO: Progress: 85.0% (tick 170/200, avg: 0.003s)
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 170
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 171
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 172
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 173
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 174
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 175
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 176
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Progress: 90.0% (tick 180/200, avg: 0.008s)
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Progress: 95.0% (tick 190/200, avg: 0.025s)
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 190
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 191
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 192
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 193
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 194
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 195
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 196
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 197
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 198
+[2025-08-09 20:20:52] ERROR: Agent agent_01 has died of dehydration at tick 199
+[2025-08-09 20:20:52] INFO: Progress: 100.0% (tick 200/200, avg: 0.006s)
+[2025-08-09 20:20:52] INFO: Snapshot written for tick 200
+[2025-08-09 20:20:52] INFO: Simulation completed in 2.26 seconds
+[2025-08-09 20:20:52] INFO: Average tick time: 0.011 seconds
+[2025-08-09 20:20:52] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 20:20:52] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 1027}
+[2025-08-09 23:24:15] INFO: Module path configured: modules/species
+[2025-08-09 23:24:15] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:24:15] INFO: World size: 20x20
+[2025-08-09 23:24:15] INFO: Starting simulation for 200 ticks
+[2025-08-09 23:24:15] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 23:24:16] INFO: Progress: 5.0% (tick 10/200, avg: 0.060s)
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 11 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 12 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 13 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 14 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 15 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 16 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 17 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 18 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 19 entries
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 20 entries
+[2025-08-09 23:24:16] INFO: Progress: 10.0% (tick 20/200, avg: 0.045s)
+[2025-08-09 23:24:16] INFO: Journal written for agent_01: 21 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 22 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 23 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 24 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 25 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 26 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 27 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 28 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 29 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 30 entries
+[2025-08-09 23:24:17] INFO: Progress: 15.0% (tick 30/200, avg: 0.042s)
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 31 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 32 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 33 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 34 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 35 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 36 entries
+[2025-08-09 23:24:17] INFO: Journal written for agent_01: 37 entries
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 37
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 38
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 39
+[2025-08-09 23:24:17] INFO: Progress: 20.0% (tick 40/200, avg: 0.029s)
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 40
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 41
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 42
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 43
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 44
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 45
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 46
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 47
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 48
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 49
+[2025-08-09 23:24:17] INFO: Progress: 25.0% (tick 50/200, avg: 0.008s)
+[2025-08-09 23:24:17] INFO: Snapshot written for tick 50
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 50
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 51
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 52
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 53
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 54
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 55
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 56
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 57
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 58
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 59
+[2025-08-09 23:24:17] INFO: Progress: 30.0% (tick 60/200, avg: 0.005s)
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 60
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 61
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 62
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 63
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 64
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 65
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 66
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 67
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 68
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 69
+[2025-08-09 23:24:17] INFO: Progress: 35.0% (tick 70/200, avg: 0.004s)
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 70
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 71
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 72
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 73
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 74
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 75
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 76
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 77
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 78
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 79
+[2025-08-09 23:24:17] INFO: Progress: 40.0% (tick 80/200, avg: 0.004s)
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 80
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 81
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 82
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 83
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 84
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 85
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 86
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 87
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 88
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 89
+[2025-08-09 23:24:17] INFO: Progress: 45.0% (tick 90/200, avg: 0.004s)
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 90
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 91
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 92
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 93
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 94
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 95
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 96
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 97
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 98
+[2025-08-09 23:24:17] ERROR: Agent agent_01 has died of dehydration at tick 99
+[2025-08-09 23:24:17] INFO: Progress: 50.0% (tick 100/200, avg: 0.004s)
+[2025-08-09 23:24:18] INFO: Snapshot written for tick 100
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Progress: 55.0% (tick 110/200, avg: 0.042s)
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Progress: 60.0% (tick 120/200, avg: 0.037s)
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:18] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Progress: 65.0% (tick 130/200, avg: 0.046s)
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Progress: 70.0% (tick 140/200, avg: 0.045s)
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:19] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Progress: 75.0% (tick 150/200, avg: 0.039s)
+[2025-08-09 23:24:20] INFO: Snapshot written for tick 150
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] ERROR: Agent agent_01 has died of dehydration at tick 152
+[2025-08-09 23:24:20] ERROR: Agent agent_01 has died of dehydration at tick 153
+[2025-08-09 23:24:20] ERROR: Agent agent_01 has died of dehydration at tick 154
+[2025-08-09 23:24:20] ERROR: Agent agent_01 has died of dehydration at tick 155
+[2025-08-09 23:24:20] ERROR: Agent agent_01 has died of dehydration at tick 156
+[2025-08-09 23:24:20] ERROR: Agent agent_01 has died of dehydration at tick 157
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Progress: 80.0% (tick 160/200, avg: 0.016s)
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:20] INFO: Progress: 85.0% (tick 170/200, avg: 0.062s)
+[2025-08-09 23:24:20] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Progress: 90.0% (tick 180/200, avg: 0.036s)
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Progress: 95.0% (tick 190/200, avg: 0.040s)
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:21] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:22] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:22] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:22] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:22] INFO: Progress: 100.0% (tick 200/200, avg: 0.038s)
+[2025-08-09 23:24:22] INFO: Snapshot written for tick 200
+[2025-08-09 23:24:22] INFO: Simulation completed in 6.17 seconds
+[2025-08-09 23:24:22] INFO: Average tick time: 0.030 seconds
+[2025-08-09 23:24:22] INFO: Journal written for agent_01: 100 entries
+[2025-08-09 23:24:22] INFO: Final statistics: {'log_dir': 'data/logs', 'journal_dir': 'data/journals', 'snapshot_dir': 'data/snapshots', 'verbosity': 'info', 'log_files': 1, 'journal_files': 1, 'snapshot_files': 4, 'total_events': 1158}
+[2025-08-09 23:24:36] INFO: Module path configured: modules/species
+[2025-08-09 23:24:36] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:24:36] INFO: World size: 20x20
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:24:36] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:24:37] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:24:37] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 23:52:21] INFO: Module path configured: modules/species
+[2025-08-09 23:52:21] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:52:21] INFO: World size: 20x20
+[2025-08-09 23:52:21] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:53:18] INFO: Module path configured: modules/species
+[2025-08-09 23:53:18] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:53:18] INFO: World size: 20x20
+[2025-08-09 23:53:18] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:53:31] INFO: Module path configured: modules/species
+[2025-08-09 23:53:31] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:53:31] INFO: World size: 20x20
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:53:31] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:53:32] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 23:57:01] INFO: Module path configured: modules/species
+[2025-08-09 23:57:01] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:57:01] INFO: World size: 20x20
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:57:01] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 23:57:50] INFO: Module path configured: modules/species
+[2025-08-09 23:57:50] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:57:50] INFO: World size: 60x20
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:57:50] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 23:59:35] INFO: Module path configured: modules/species
+[2025-08-09 23:59:35] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:59:35] INFO: World size: 60x20
+[2025-08-09 23:59:35] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:59:35] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:59:35] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:59:35] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:59:35] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:59:36] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:59:36] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:59:36] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:59:36] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:59:36] INFO: Journal written for agent_01: 10 entries
+[2025-08-09 23:59:43] INFO: Module path configured: modules/species
+[2025-08-09 23:59:43] INFO: Simulation initialized with seed 12345
+[2025-08-09 23:59:43] INFO: World size: 60x20
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 1 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 2 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 3 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 4 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 5 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 6 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 7 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 8 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 9 entries
+[2025-08-09 23:59:43] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 00:01:28] INFO: Module path configured: modules/species
+[2025-08-10 00:01:28] INFO: Simulation initialized with seed 12345
+[2025-08-10 00:01:28] INFO: World size: 60x20
+[2025-08-10 00:01:28] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 00:01:28] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 00:01:28] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 00:01:28] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 00:01:28] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 00:01:29] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 00:01:29] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 00:01:29] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 00:01:29] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 00:01:29] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 00:06:05] INFO: Module path configured: modules/species
+[2025-08-10 00:06:05] INFO: Simulation initialized with seed 12345
+[2025-08-10 00:06:05] INFO: World size: 60x20
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 00:06:05] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 00:06:42] INFO: Module path configured: modules/species
+[2025-08-10 00:06:42] INFO: Simulation initialized with seed 12345
+[2025-08-10 00:06:42] INFO: World size: 60x20
+[2025-08-10 00:06:42] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 00:06:42] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 00:06:43] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 01:46:28] INFO: Module path configured: modules/species
+[2025-08-10 01:46:28] INFO: Simulation initialized with seed 12345
+[2025-08-10 01:46:28] INFO: World size: 60x20
+[2025-08-10 01:46:28] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 01:46:28] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 01:46:28] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 01:46:28] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 01:46:28] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 01:46:29] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 01:46:29] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 01:46:29] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 01:46:29] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 01:46:29] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 01:57:24] INFO: Module path configured: modules/species
+[2025-08-10 01:57:24] INFO: Simulation initialized with seed 12345
+[2025-08-10 01:57:24] INFO: World size: 60x20
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 01:57:24] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 02:10:10] INFO: Module path configured: modules/species
+[2025-08-10 02:10:10] INFO: Simulation initialized with seed 12345
+[2025-08-10 02:10:10] INFO: World size: 60x20
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 02:10:10] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 02:10:11] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 02:31:19] INFO: Module path configured: modules/species
+[2025-08-10 02:31:19] INFO: Simulation initialized with seed 12345
+[2025-08-10 02:31:19] INFO: World size: 60x20
+[2025-08-10 02:31:19] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 02:31:19] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 02:31:19] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 02:31:20] INFO: Journal written for agent_01: 10 entries
+[2025-08-10 02:46:02] INFO: Module path configured: modules/species
+[2025-08-10 02:46:02] INFO: Simulation initialized with seed 12345
+[2025-08-10 02:46:02] INFO: World size: 60x20
+[2025-08-10 02:47:36] INFO: Module path configured: modules/species
+[2025-08-10 02:47:36] INFO: Simulation initialized with seed 12345
+[2025-08-10 02:47:36] INFO: World size: 60x20
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 1 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 2 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 3 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 4 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 5 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 6 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 7 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 8 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 9 entries
+[2025-08-10 02:47:36] INFO: Journal written for agent_01: 10 entries
+[2025-08-11 03:27:45] INFO: Module path configured: modules/species
+[2025-08-11 03:27:45] INFO: Simulation initialized with seed 12345
+[2025-08-11 03:27:45] INFO: World size: 60x20
+[2025-08-11 03:27:45] INFO: Journal written for agent_01: 1 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 2 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 3 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 4 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 5 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 6 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 7 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 8 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 9 entries
+[2025-08-11 03:27:46] INFO: Journal written for agent_01: 10 entries
+[2025-08-11 03:42:55] INFO: Module path configured: modules/species
+[2025-08-11 03:42:55] INFO: Simulation initialized with seed 12345
+[2025-08-11 03:42:55] INFO: World size: 60x20
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 1 entries
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 2 entries
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 3 entries
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 4 entries
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 5 entries
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 6 entries
+[2025-08-11 03:42:55] INFO: Journal written for agent_01: 7 entries
+[2025-08-11 03:42:56] INFO: Journal written for agent_01: 8 entries
+[2025-08-11 03:42:56] INFO: Journal written for agent_01: 9 entries
+[2025-08-11 03:42:56] INFO: Journal written for agent_01: 10 entries
+[2025-08-11 09:45:55] INFO: Module path configured: modules/species
+[2025-08-11 09:45:55] INFO: Simulation initialized with seed 12345
+[2025-08-11 09:45:55] INFO: World size: 60x20
+[2025-08-11 09:45:55] INFO: Journal written for agent_01: 1 entries
+[2025-08-11 09:45:55] INFO: Journal written for agent_01: 2 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 3 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 4 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 5 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 6 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 7 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 8 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 9 entries
+[2025-08-11 09:45:56] INFO: Journal written for agent_01: 10 entries
+[2025-08-11 09:48:51] INFO: Module path configured: modules/species
+[2025-08-11 09:48:51] INFO: Simulation initialized with seed 12345
+[2025-08-11 09:48:51] INFO: World size: 60x20
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 1 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 2 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 3 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 4 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 5 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 6 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 7 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 8 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 9 entries
+[2025-08-11 09:48:51] INFO: Journal written for agent_01: 10 entries
+[2025-08-11 09:51:16] INFO: Module path configured: modules/species
+[2025-08-11 09:51:16] INFO: Simulation initialized with seed 12345
+[2025-08-11 09:51:16] INFO: World size: 60x20
+[2025-08-11 09:51:16] INFO: Journal written for agent_01: 1 entries
+[2025-08-11 09:51:16] INFO: Journal written for agent_01: 2 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 3 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 4 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 5 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 6 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 7 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 8 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 9 entries
+[2025-08-11 09:51:17] INFO: Journal written for agent_01: 10 entries
+[2025-08-11 09:53:26] INFO: Module path configured: modules/species
+[2025-08-11 09:53:26] INFO: Simulation initialized with seed 12345
+[2025-08-11 09:53:26] INFO: World size: 60x20
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 1 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 2 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 3 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 4 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 5 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 6 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 7 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 8 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 9 entries
+[2025-08-11 09:53:26] INFO: Journal written for agent_01: 10 entries
